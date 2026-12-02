@@ -164,7 +164,7 @@ Projet `advanced-cloud-ai`, région `europe-west1`. Vérifiés en lecture le 23/
 | Logs Explorer | https://console.cloud.google.com/logs/query?project=advanced-cloud-ai |
 | Dépôt Terraform | https://github.com/DeJongnick/ai-cloud-infra-terraform-student |
 | Dépôt applicatif et runs CI | https://github.com/DeJongnick/td2-fraud-api-albertschool/actions |
-| TD1 (individuel, Léo) | https://github.com/lbouchand-eng/td1-scoring-albertschool |
+| TD1 (Léo, retenu pour l'équipe) | notebook : `docs/seance-1/td1_experiences.ipynb` ; fork : https://github.com/lbouchand-eng/td1-scoring-albertschool |
 
 Runs GitHub Actions (branche `ci-livraison`) :
 - `release`, **échec volontaire sur le test de fumée** (modèle `next` : `/health` 200, `/predict` 500) :
@@ -209,7 +209,7 @@ Ce qui n'existe plus, et quoi montrer à la place :
 
 ## 5. Questions probables (critère 4)
 
-**TD1 (Léo, individuel)**
+**TD1 (Léo, retenu pour l'équipe)**
 - *Qu'est-ce qui limitait le service ?* `enrich` relisait les 500 000 lignes d'historique à chacun des
   55 appels de `query` par transaction : 13,88 ms sur 14,95 ms de temps serveur (93 %), contre 0,12 ms
   pour le modèle. Il passe de 1,40 à 10,38 ms par transaction quand H passe de 50 000 à 500 000.
@@ -273,7 +273,7 @@ Ce qui n'existe plus, et quoi montrer à la place :
 | Point | Phrase à dire |
 | --- | --- |
 | Critères TD6 figés le 20/11 à 12 h 38, après la création des révisions candidates du 19/11 (19 h 45) | « Le 19/11, nous avons déployé avant d'écrire nos critères. C'est noté dans `mesures.md`. Le 20/11, les critères ont été écrits avant l'ombre et les paliers, mais pas avant cette première révision. » |
-| TD1 fait tardivement | « Le TD1 était individuel ; je l'ai refait de bout en bout, mesures comprises, dans mon fork. » |
+| TD1 fait tardivement | « Je l'ai fait de bout en bout, mesures comprises, dans mon fork ; il vaut pour toute l'équipe, et le notebook est dans `docs/seance-1/`. » |
 | Entraînement final sur 3 mois et 4 threads au lieu de 12 mois et 8 threads | « Sur consigne de l'enseignant, pour tenir le temps de séance. La règle d'entrée a été appliquée une fois sur ce modèle. » |
 | Ombre de « Après le TD » non vérifiée de bout en bout | « L'abonnement a été créé puis supprimé par Terraform, mais le flux `ff-td6` était arrêté : aucun message n'est arrivé. » |
 | Chiffres DDP (étape 4 du TD5) absents | « Nous n'avons pas noté les débits de la démonstration ; la question 6 est répondue sur le principe. » |
